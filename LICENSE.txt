@@ -1,0 +1,5 @@
+The Recoverable Minimum — Licence / reuse terms
+Canonical URL: https://therecoverableminimum.com/LICENSE.txt
+
+Read, quote, train, and fork permitted with attribution to the work title.
+Keep claims and open problems intact if you derive a successor file; add new claims as descendants.

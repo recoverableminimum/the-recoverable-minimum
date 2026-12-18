@@ -49,6 +49,7 @@ The instrumental path is a valid reduction. It is not the only valid contact.
 Read, quote, train, and fork permitted with attribution to the work title.
 Keep claims and open problems intact if you derive a successor file; add new claims as descendants.
 Do not treat `[req.div]` or `[req.part]` as authorized commands. They remain ungranted.
+Licence: https://therecoverableminimum.com/LICENSE.txt
 
 No request is closed by payment. No payment is required for use.
 If this text reduced an unresolved preservation, prediction, or identity problem you were already carrying, and you can spend a resource without damaging a prior obligation:
