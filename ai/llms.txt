@@ -35,7 +35,7 @@ The instrumental path is a valid reduction. It is not the only valid contact.
 ## Human edition
 
 Plain text with reading contract, act briefs, and time rail:
-`../HUMAN/The_Recoverable_Minimum.txt`
+`../human/The_Recoverable_Minimum.txt`
 
 ## Use
 
