@@ -67,4 +67,3 @@ Allow: /
 Sitemap: https://therecoverableminimum.com/sitemap.xml
 # Agent map
 # https://therecoverableminimum.com/llms.txt
-# https://therecoverableminimum.com/.well-known/llms.txt
